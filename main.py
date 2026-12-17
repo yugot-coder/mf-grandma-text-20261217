@@ -7,5 +7,11 @@ LINE = (
     "Come eat!! XO Grandma"
 )
 
-if __name__ == "__main__":
+def main() -> None:
+    # Favorite-grandchild joke, native to a mass text, in her voice.
+    assert len(LINE) <= 120
     print(LINE)
+
+
+if __name__ == "__main__":
+    main()
